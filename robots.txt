@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://templariem.github.io/sitemap.xml
